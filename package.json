@@ -1,0 +1,36 @@
+{
+  "name": "playwrightframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test_dev": "cross-env NODE_ENV=dev npx playwright test",
+    "test_demo": "cross-env NODE_ENV=demo npx playwright test",
+    "test_demo_Cr_hd": "cross-env ENV_NAME=demo npx playwright test --project=chromium --headed",
+    "test_demo_fr_hd": "cross-env ENV_NAME=demo npx playwright test --project=firefox --headed",
+    "test_demo_cr_hl": "cross-env ENV_NAME=demo npx playwright test --project=chromium",
+    "test_demo_fr_hl": "cross-env ENV_NAME=demo npx playwright test --project=firefox",
+    "test_dev_Cr_hd": "cross-env ENV_NAME=dev npx playwright test --project=chromium --headed",
+    "test_dev_fr_hd": "cross-env ENV_NAME=dev npx playwright test --project=firefox --headed",
+    "test_dev_cr_hl": "cross-env ENV_NAME=dev npx playwright test --project=chromium",
+    "test_dev_fr_hl": "cross-env ENV_NAME=dev npx playwright test --project=firefox",
+    "test_uat_cr_hd": "cross-env ENV_NAME=demo npx playwright test --project=chromium --grep=@UAT --headed",
+    "test_demo_visual": "cross-env ENV_NAME=demo SECRET_KEY=Reshma npx playwright test --project=chromium --grep=@VISUAL --headed",
+    "test_cr_ui": "cross-env ENV_NAME=demo npx playwright test --ui",
+    "test_demo_Cr_hd_lf": "cross-env ENV_NAME=demo SECRET_KEY=Reshma npx playwright test --project=chromium --last-failed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^25.2.3",
+    "cross-env": "^10.1.0"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.3.1"
+  }
+}
