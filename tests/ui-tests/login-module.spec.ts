@@ -1,6 +1,6 @@
-import {expect, test} from "../fixtures/hooks-fixtures";
-import loginModuleData from "../data/login-module-data.json";
-import CommonUtils from "../utils/common-util";
+import {expect, test} from "../../fixtures/hooks-fixtures";
+import loginModuleData from "../../data/ui-data/login-module-data.json";
+import CommonUtils from "../../utils/common-util";
 import fs from "fs";
 test.use({storageState:{
     cookies:[],

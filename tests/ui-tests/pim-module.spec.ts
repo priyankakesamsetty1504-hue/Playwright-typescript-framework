@@ -1,5 +1,5 @@
-import {test,expect} from "../fixtures/hooks-fixtures";
-import pimModuleData from "../data/pim-module-data.json"; 
+import {test,expect} from "../../fixtures/hooks-fixtures";
+import pimModuleData from "../../data/ui-data/pim-module-data.json"; 
 test('[PIM]Verify that a new employee is succesfully created under the PIM Module]',{
     tag:['@UI','@UAT','@Dev']
 }, async ({gotoUrl, leftNavigationPage, pimPage}) => {

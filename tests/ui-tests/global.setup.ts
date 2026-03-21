@@ -1,4 +1,4 @@
-import {test} from '../fixtures/common-fixtures';
+import {test} from '../../fixtures/common-fixtures';
 import {expect} from '@playwright/test';
 test('Global setup for Auto Login',async({page,loginPage,CommonUtils,dashboardPage})=>{
     locale: 'en-US';
